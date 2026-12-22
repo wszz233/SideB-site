@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh" data-title-zh="技术支持与常见问题 — Side B" data-title-en="Support & FAQ — Side B">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Side B support, troubleshooting, and FAQ for iPhone and Mac.">
+  <meta name="color-scheme" content="light dark">
+  <title>技术支持与常见问题 — Side B</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Side B</span>
+      </a>
+      <nav class="nav-group" aria-label="Primary">
+        <div class="nav-links">
+          <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
+          <a href="support.html" class="active"><span class="zh">支持</span><span class="en">Support</span></a>
+          <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+          <a href="terms.html"><span class="zh">条款</span><span class="en">Terms</span></a>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="true">中</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <span class="spec-badge">
+        <span class="spec-dot" aria-hidden="true"></span>
+        SUPPORT · FAQ
+      </span>
+      <h1>
+        <span class="zh">技术支持</span>
+        <span class="en">Support</span>
+      </h1>
+      <p>
+        <span class="zh">遇到同步、导入、DAW 拖拽或购买问题？先看看下面的常见问题，或直接发邮件联系开发者。</span>
+        <span class="en">Need help with sync, importing, DAW dragging, or purchases? Check the FAQ below or send us an email directly.</span>
+      </p>
+    </section>
+
+    <section class="contact-box">
+      <div>
+        <h2>
+          <span class="zh">邮件联系开发者</span>
+          <span class="en">Email Support</span>
+        </h2>
+        <p>
+          <span class="zh">建议附上你的设备型号、系统版本（iOS / macOS）、DAW 名称以及简短复现步骤，方便更快定位问题。</span>
+          <span class="en">Please include your device model, OS version (iOS / macOS), DAW name, and brief steps to reproduce if reporting a bug.</span>
+        </p>
+      </div>
+      <a class="btn btn-signal mono" href="mailto:1956518184a@gmail.com?subject=Side%20B%20Support">1956518184a@gmail.com</a>
+    </section>
+
+    <section class="faq-list">
+      <details class="faq-item" open>
+        <summary>
+          <span class="zh">「WAV 导出（DAW 通用）」有什么作用？</span>
+          <span class="en">What is WAV Export (DAW-Ready PCM) for?</span>
+        </summary>
+        <div class="faq-body">
+          <span class="zh">录屏和辅助录音的原始音频通常为 AAC（<code>.m4a</code>）格式。导出为 <code>.wav</code> 的实际价值是生成<strong>未压缩的 PCM 音频文件</strong>，避免在剪辑、切片或导入工程时产生二次有损压缩，并确保兼容所有主流 DAW 与硬件采样器。</span>
+          <span class="en">Screen recordings and voice memos typically start as AAC (<code>.m4a</code>). Exporting to <code>.wav</code> produces an <strong>uncompressed PCM file</strong> that avoids repeated re-compression during slicing or editing and stays universally compatible across DAWs and hardware samplers.</span>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="zh">iPhone 和 Mac 之间没有自动同步怎么办？</span>
+          <span class="en">Why aren’t my items syncing between iPhone and Mac?</span>
+        </summary>
+        <div class="faq-body">
+          <span class="zh">请确认双端登录了同一 Apple 账户，且均已开启「设置 → Apple 账户 → iCloud → 云盘（iCloud Drive）」。你可以在 Side B 的「设置」页面查看当前是 iCloud 同步状态还是本地模式，并点击「刷新同步」手动触发检查。</span>
+          <span class="en">Make sure both devices are signed into the same Apple Account with iCloud Drive enabled. Open Side B Settings to check whether your library is using iCloud Drive or Local mode, and tap Refresh Sync to trigger a manual check.</span>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="zh">如何在 Mac 上将音频或 Hook 切片拖进 DAW？</span>
+          <span class="en">How do I drag audio or Hook slices into my DAW on Mac?</span>
+        </summary>
+        <div class="faq-body">
+          <span class="zh">直接在 Mac 端窗口顶栏切换「完整 / 切片」与「M4A / WAV」（其中 Hook 切片与 WAV 导出（DAW 通用）需解锁 Pro），然后按住任意黑胶唱片卡片直接拖放到 Logic Pro 等 DAW 的音轨区域即可。如果音频刚从 iCloud 同步过来且尚未下载完成，请先点击卡片完成下载后再拖拽。</span>
+          <span class="en">Use the macOS toolbar switches to choose Full / Slice and M4A / WAV (Hook slice drag and DAW-ready PCM WAV export require Pro), then drag any vinyl card directly onto a track in Logic Pro or your DAW. If an item is still downloading from iCloud, click it once to finish downloading first.</span>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="zh">拒绝或限制了相册权限后，还能导入个人视频吗？</span>
+          <span class="en">Can I still import personal videos with limited or denied Photo Library access?</span>
+        </summary>
+        <div class="faq-body">
+          <span class="zh">可以。受限或拒绝完整相册权限时，前台自动嗅探最近录屏功能会停用，但你仍可随时点击右上角 <code>+</code> 通过系统原生选择器（<code>PhotosPicker</code>）手动选取单个个人视频提取音轨与封面。</span>
+          <span class="en">Yes. Automatic recent screen-recording detection requires full Photo Library access, but you can always tap <code>+</code> to pick individual personal videos through the system <code>PhotosPicker</code> without granting broad library access.</span>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="zh">换设备或重装后如何恢复 Side B Pro？</span>
+          <span class="en">How do I restore my Side B Pro purchase?</span>
+        </summary>
+        <div class="faq-body">
+          <span class="zh">Side B Pro 为 iPhone + Mac 通用买断（支持家人共享）。使用购买时的同一 Apple 账户登录 App Store，打开 Side B「设置 → 恢复购买」即可恢复权益，无需重复付费。</span>
+          <span class="en">Side B Pro is a universal one-time purchase for iPhone and Mac with Family Sharing support. Sign into the App Store with the same Apple Account and choose Settings → Restore Purchases inside Side B.</span>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="zh">如何清理导出切片缓存？</span>
+          <span class="en">How do I clear cached Hook export files?</span>
+        </summary>
+        <div class="faq-body">
+          <span class="zh">为了保证 Mac 拖拽进 DAW 的即时响应，Side B 会在后台预生成切片缓存。你可以随时在「设置 → 清理导出切片缓存」中一键清理，这不会删除你的原始灵感音频或已标记的 Hook 区间。</span>
+          <span class="en">Side B pre-renders Hook slices in the background for fast DAW dragging. You can clear those cached files anytime in Settings → Clear Export Cache without deleting your original audio or saved Hook ranges.</span>
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="zh">支持哪些系统版本？</span>
+          <span class="en">What are the system requirements?</span>
+        </summary>
+        <div class="faq-body">
+          <span class="zh">Side B 采用 Apple 原生技术栈构建，需要 <strong>iOS 26.0 或更高版本</strong>（iPhone）以及 <strong>macOS 26.0 或更高版本</strong>（Mac）。</span>
+          <span class="en">Side B is built with Apple-native APIs and requires <strong>iOS 26.0 or later</strong> on iPhone and <strong>macOS 26.0 or later</strong> on Mac.</span>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono">© 2026 Side B</div>
+      <div class="footer-links">
+        <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
+        <a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
+        <a href="terms.html"><span class="zh">使用条款</span><span class="en">Terms</span></a>
+        <a href="mailto:1956518184a@gmail.com" class="mono">1956518184a@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

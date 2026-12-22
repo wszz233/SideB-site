@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh" data-title-zh="隐私政策 — Side B" data-title-en="Privacy Policy — Side B">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Side B Privacy Policy: zero data collection, local-first storage, private iCloud Drive sync.">
+  <meta name="color-scheme" content="light dark">
+  <title>隐私政策 — Side B</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Side B</span>
+      </a>
+      <nav class="nav-group" aria-label="Primary">
+        <div class="nav-links">
+          <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
+          <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
+          <a href="privacy.html" class="active"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+          <a href="terms.html"><span class="zh">条款</span><span class="en">Terms</span></a>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="true">中</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="page-hero">
+      <span class="spec-badge">
+        <span class="spec-dot" aria-hidden="true"></span>
+        <span class="mono">EFFECTIVE · 2026-12-22</span>
+      </span>
+      <h1>
+        <span class="zh">隐私政策</span>
+        <span class="en">Privacy Policy</span>
+      </h1>
+      <p>
+        <span class="zh">Side B 采用本地优先（Local-First）架构设计。我们不收集、不存储、也不出售你的任何个人数据或音频内容。</span>
+        <span class="en">Side B is built local-first. We do not collect, store, track, or sell your personal data or audio content.</span>
+      </p>
+    </section>
+
+    <div class="summary-grid">
+      <div class="summary-box">
+        <div class="k"><span class="zh">收集的数据</span><span class="en">Data Collected</span></div>
+        <div class="v"><span class="zh">不收集任何数据</span><span class="en">None</span></div>
+      </div>
+      <div class="summary-box">
+        <div class="k"><span class="zh">第三方 SDK</span><span class="en">Third-Party SDKs</span></div>
+        <div class="v"><span class="zh">零追踪 / 零广告</span><span class="en">Zero trackers or ads</span></div>
+      </div>
+      <div class="summary-box">
+        <div class="k"><span class="zh">云端存储</span><span class="en">Cloud Storage</span></div>
+        <div class="v"><span class="zh">仅你个人的 iCloud Drive</span><span class="en">Your own iCloud Drive</span></div>
+      </div>
+    </div>
+
+    <article class="doc-card">
+      <div class="zh">
+        <h2>1. 我们收集的信息</h2>
+        <p><strong>Side B 不收集任何个人身份信息、使用分析、设备标识符、崩溃日志追踪或音频内容。</strong>本应用无需注册账号，也没有自建后端服务器，开发者无法访问你保存的录音、导入的音频、视频封面、标签、备注或 BPM 数据。</p>
+
+        <h2>2. 数据存储与 iCloud Drive 同步</h2>
+        <p>你的所有灵感数据（包括 <code>meta.json</code>、音频文件、封面图片以及临时导出的 Hook 切片缓存）均保存在你的设备本地沙盒目录中。如果你在系统设置中开启了 iCloud Drive，这些文件会通过 Apple 提供的 <strong>iCloud Drive 个人容器</strong>在你登录同一 Apple 账户的 iPhone 与 Mac 之间同步。该同步过程完全由 Apple 的 iCloud 基础设施加密与托管，受 Apple 隐私政策约束，开发者无法读取你的 iCloud 内容。</p>
+
+        <h2>3. 系统权限使用说明</h2>
+        <ul>
+          <li><strong>麦克风（Microphone）</strong>：仅在你主动点击应用内辅助录音按钮时用于录制本地音频灵感（AAC <code>.m4a</code>），录音结束后即刻写入本地。不会在后台静默录音或上传。</li>
+          <li><strong>照片图库（Photo Library）</strong>：仅用于检测最近新增的个人录屏或视频、从你选中的视频中提取音轨与关键帧封面。即使你选择「受限访问」或拒绝完整权限，仍可通过系统原生 <code>PhotosPicker</code> 手动挑选单个视频进行导入。</li>
+          <li><strong>Apple Vision 抠图</strong>：视频关键帧的前景主体提取完全在你的设备端（On-Device）通过 Apple 原生 Vision 框架完成，图像不会发送至任何外部服务器。</li>
+        </ul>
+
+        <h2>4. 购买与 StoreKit 2</h2>
+        <p>Side B Pro 一次性买断交易完全由 Apple App Store（StoreKit 2）处理。我们不会接触或保存你的信用卡、账单地址或任何支付凭据。恢复购买与权益校验由 Apple 提供并受 Apple 隐私条款保护。</p>
+
+        <h2>5. 第三方服务与跟踪</h2>
+        <p>Side B 不集成任何第三方分析、广告、归因或社交登录 SDK，也不会在不同 App 或网站之间跟踪你的活动。</p>
+
+        <h2>6. 数据控制与删除</h2>
+        <p>你可以随时在应用内删除单条灵感、在「设置 → 清理导出切片缓存」清除临时导出文件，或卸载应用以移除本地数据。若要永久清除云端副本，可在 iPhone 或 Mac 的 iCloud Drive 设置中删除 Side B 的同步数据。</p>
+
+        <h2>7. 儿童隐私</h2>
+        <p>由于 Side B 不收集任何个人数据，因此我们不会有意向未满 13 周岁（或当地适用法规定义的儿童）收集任何个人信息。</p>
+
+        <h2>8. 政策更新与联系方式</h2>
+        <p>如果未来版本调整了数据处理方式，我们会在本页面更新生效日期并说明变更内容。如对本隐私政策有任何疑问，请通过邮件联系我们：<a class="text-link mono" href="mailto:1956518184a@gmail.com">1956518184a@gmail.com</a>。</p>
+      </div>
+
+      <div class="en">
+        <h2>1. Information We Collect</h2>
+        <p><strong>Side B does not collect any personally identifiable information, analytics, device identifiers, tracking telemetry, or audio content.</strong> The app requires no account and operates no developer-owned backend servers. We cannot access your recordings, imported audio, covers, tags, notes, or BPM metadata.</p>
+
+        <h2>2. Storage &amp; iCloud Drive Sync</h2>
+        <p>All of your items (including <code>meta.json</code>, audio files, cover images, and temporary Hook export caches) are stored locally in the app container on your device. If you enable iCloud Drive, items sync automatically across your iPhone and Mac through your own <strong>private iCloud Drive container</strong> managed by Apple under Apple’s Privacy Policy. We have no access to your iCloud data.</p>
+
+        <h2>3. System Permissions</h2>
+        <ul>
+          <li><strong>Microphone</strong>: Used solely when you tap the in-app record button to capture a local audio memo (AAC <code>.m4a</code>). Audio is saved immediately to your device and is never recorded in the background or uploaded to us.</li>
+          <li><strong>Photo Library</strong>: Used to detect recent personal screen recordings or videos and extract their audio track and keyframe thumbnails. If you grant limited access or deny full access, you can still import individual videos via Apple’s system <code>PhotosPicker</code>.</li>
+          <li><strong>On-Device Vision</strong>: Foreground subject lifting for vinyl card covers runs 100% on-device using Apple’s Vision framework. Images never leave your device.</li>
+        </ul>
+
+        <h2>4. Purchases &amp; StoreKit 2</h2>
+        <p>All Side B Pro lifetime purchases are processed directly by Apple via StoreKit 2. We never receive or store your payment card details, billing address, or financial information. Entitlement checks and purchase restoration are handled by Apple.</p>
+
+        <h2>5. Third-Party Services &amp; Tracking</h2>
+        <p>Side B contains zero third-party analytics, advertising, attribution, or social SDKs and does not track you across apps or websites.</p>
+
+        <h2>6. Data Control &amp; Deletion</h2>
+        <p>You can delete individual items anytime inside Side B, clear temporary export caches in Settings, or uninstall the app to remove local files. To remove synced copies from the cloud, delete Side B data from your iCloud Drive settings on iPhone or Mac.</p>
+
+        <h2>7. Children’s Privacy</h2>
+        <p>Because Side B collects no personal data, we do not knowingly collect information from children under 13 (or the minimum age required in your jurisdiction).</p>
+
+        <h2>8. Updates &amp; Contact</h2>
+        <p>If future versions change how data is handled, we will update this page and its effective date. For any privacy questions, contact us at <a class="text-link mono" href="mailto:1956518184a@gmail.com">1956518184a@gmail.com</a>.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono">© 2026 Side B</div>
+      <div class="footer-links">
+        <a href="index.html"><span class="zh">首页</span><span class="en">Home</span></a>
+        <a href="terms.html"><span class="zh">使用条款</span><span class="en">Terms</span></a>
+        <a href="support.html"><span class="zh">技术支持</span><span class="en">Support</span></a>
+        <a href="mailto:1956518184a@gmail.com" class="mono">1956518184a@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

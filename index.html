@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-lang="zh" data-title-zh="Side B — 手机 3 秒抓灵感，Mac 一把拖进 DAW" data-title-en="Side B — Capture audio ideas on iPhone, drag into your DAW on Mac">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Side B: Apple-native audio inspiration inbox for iPhone and Mac. Visual vinyl cards, zero-pop Hook loops, iCloud Drive sync, and drag straight into your DAW.">
+  <meta name="color-scheme" content="light dark">
+  <title>Side B — 手机 3 秒抓灵感，Mac 一把拖进 DAW</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Side B</span>
+      </a>
+      <nav class="nav-group" aria-label="Primary">
+        <div class="nav-links">
+          <a href="#features"><span class="zh">功能</span><span class="en">Features</span></a>
+          <a href="#pricing"><span class="zh">定价</span><span class="en">Pricing</span></a>
+          <a href="support.html"><span class="zh">支持</span><span class="en">Support</span></a>
+          <a href="privacy.html"><span class="zh">隐私</span><span class="en">Privacy</span></a>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-set-lang="zh" aria-pressed="true">中</button>
+          <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="spec-badge">
+            <span class="spec-dot" aria-hidden="true"></span>
+            iOS 26 · macOS 26 · APPLE NATIVE
+          </span>
+          <h1>
+            <span class="zh">手机 3 秒抓灵感，<br>Mac 一把拖进 DAW。</span>
+            <span class="en">Capture ideas in 3s.<br>Drag straight into your DAW.</span>
+          </h1>
+          <p class="hero-sub">
+            <span class="zh">面向音乐人的本地音频与语音灵感收件箱。用黑胶卡片整理录音、个人相册视频音轨与音频素材，标记零爆音 Hook 循环，通过 iCloud Drive 无缝同步到 Mac，直接拖入工程轨道。</span>
+            <span class="en">An Apple-native audio and voice inspiration inbox for musicians. Organize recordings, local audio files, and personal Photo Library videos as vinyl cards, loop seamless Hooks, sync via iCloud Drive, and drag directly into your DAW.</span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-signal" href="#pricing">
+              <span class="zh">即将上架 App Store</span>
+              <span class="en">Coming to App Store</span>
+            </a>
+            <a class="btn btn-outline" href="#features">
+              <span class="zh">了解工作流</span>
+              <span class="en">Explore workflow</span>
+            </a>
+          </div>
+          <p class="hero-meta">
+            <span class="zh">零账号 · 零广告 · 零第三方 SDK · 纯本地 + 个人 iCloud Drive</span>
+            <span class="en">No accounts · No ads · Zero third-party SDKs · Local + your iCloud Drive</span>
+          </p>
+        </div>
+
+        <div class="demo-stage">
+          <div class="vinyl-card" id="vinyl-demo-card">
+            <div class="vinyl-card-top">
+              <span class="star-pill">
+                <span class="star-icon" aria-hidden="true">★</span>
+                <span class="mono">5.0</span>
+              </span>
+              <span class="status-chip" id="vinyl-demo-status">
+                <span class="zh">HOOK 就绪 · 点击试听</span>
+                <span class="en">HOOK READY · TAP TO PLAY</span>
+              </span>
+            </div>
+
+            <button type="button" class="vinyl-btn" id="vinyl-demo-btn" aria-pressed="false" aria-label="Toggle vinyl loop preview">
+              <div class="vinyl-disc-wrap">
+                <svg class="progress-ring" viewBox="0 0 234 234" aria-hidden="true">
+                  <circle class="ring-track" cx="117" cy="117" r="114"></circle>
+                  <circle class="ring-bar" cx="117" cy="117" r="114"></circle>
+                </svg>
+                <div class="vinyl-disc">
+                  <div class="vinyl-label">
+                    <span class="bpm-val">120</span>
+                    <span class="bpm-unit">BPM</span>
+                    <span class="label-dot" aria-hidden="true"></span>
+                    <span class="spindle" aria-hidden="true"></span>
+                  </div>
+                </div>
+              </div>
+            </button>
+
+            <div class="vinyl-meta">
+              <span class="vinyl-title">
+                <span class="zh">Midnight Rhodes Sketch</span>
+                <span class="en">Midnight Rhodes Sketch</span>
+              </span>
+              <span class="vinyl-sub">120 BPM · 00:08.0</span>
+            </div>
+
+            <div class="waveform-strip" aria-hidden="true">
+              <div class="waveform-bars">
+                <span class="wf-bar" style="height:28%"></span>
+                <span class="wf-bar" style="height:44%"></span>
+                <span class="wf-bar" style="height:36%"></span>
+                <span class="wf-bar" style="height:52%"></span>
+                <span class="wf-bar" style="height:30%"></span>
+                <span class="wf-bar" style="height:60%"></span>
+                <span class="wf-bar in-hook" style="height:76%"></span>
+                <span class="wf-bar in-hook" style="height:92%"></span>
+                <span class="wf-bar in-hook" style="height:68%"></span>
+                <span class="wf-bar in-hook" style="height:84%"></span>
+                <span class="wf-bar in-hook" style="height:96%"></span>
+                <span class="wf-bar in-hook" style="height:72%"></span>
+                <span class="wf-bar in-hook" style="height:60%"></span>
+                <span class="wf-bar in-hook" style="height:88%"></span>
+                <span class="wf-bar in-hook" style="height:98%"></span>
+                <span class="wf-bar in-hook" style="height:74%"></span>
+                <span class="wf-bar in-hook" style="height:66%"></span>
+                <span class="wf-bar in-hook" style="height:86%"></span>
+                <span class="wf-bar in-hook" style="height:94%"></span>
+                <span class="wf-bar in-hook" style="height:62%"></span>
+                <span class="wf-bar in-hook" style="height:78%"></span>
+                <span class="wf-bar in-hook" style="height:56%"></span>
+                <span class="wf-bar" style="height:46%"></span>
+                <span class="wf-bar" style="height:34%"></span>
+                <span class="wf-bar" style="height:48%"></span>
+                <span class="wf-bar" style="height:38%"></span>
+                <span class="wf-bar" style="height:26%"></span>
+                <span class="wf-bar" style="height:32%"></span>
+                <span class="wf-bar" style="height:22%"></span>
+                <span class="wf-bar" style="height:18%"></span>
+                <span class="wf-bar" style="height:16%"></span>
+                <span class="wf-bar" style="height:12%"></span>
+              </div>
+              <div class="waveform-legend">
+                <span>00:04.2</span>
+                <span class="hook-badge">HOOK LOOP · 10ms COSINE FADE</span>
+                <span>00:12.2</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="daw-drag-pill" aria-hidden="true">
+            <span class="tag-hook">HOOK</span>
+            <span>Midnight Rhodes.wav</span>
+            <span class="divider">|</span>
+            <span>120 BPM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">01 — WORKFLOW</span>
+            <h2>
+              <span class="zh">克制的硬件感，专注灵感闭环。</span>
+              <span class="en">Hardware restraint. Focused idea loop.</span>
+            </h2>
+          </div>
+          <p class="section-desc">
+            <span class="zh">不做臃肿的音频工作站，只把「随手记 → 快速听 → 拖进 DAW」做到干脆利落。</span>
+            <span class="en">Not another bloated audio editor — just fast capture, instant auditioning, and effortless DAW handoff.</span>
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <span class="feature-index">F-01 / CAPTURE</span>
+            <h3>
+              <span class="zh">3 秒极速入库</span>
+              <span class="en">3-Second Capture</span>
+            </h3>
+            <p>
+              <span class="zh">支持一键导入本地音频（.m4a / .mp3 / .wav）、个人相册视频一键抽音轨（自动跳过暗屏片尾并提取关键帧），以及零表单极简辅助录音（44.1kHz AAC，点停即生成黑胶卡片）。</span>
+              <span class="en">Import local audio (.m4a / .mp3 / .wav), extract audio tracks from your personal Photo Library videos with automatic dark-outro detection, or record a quick voice/instrument memo with zero blocking forms.</span>
+            </p>
+            <div class="feature-tags">
+              <span class="micro-tag">AAC .m4a</span>
+              <span class="micro-tag">.mp3 / .wav</span>
+              <span class="micro-tag">PhotosPicker</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index">F-02 / AUDITION</span>
+            <h3>
+              <span class="zh">黑胶封面与零爆音 Hook 循环</span>
+              <span class="en">Vinyl Cards &amp; Zero-Pop Hook Loop</span>
+            </h3>
+            <p>
+              <span class="zh">基于 AVAudioEngine 与 10ms 余弦淡入淡出缓冲边界，在波形上拖好 Hook 区间后点击唱片即可无缝循环。配合设备端 Apple Vision 自动抠图，一键切换「主体贴黑胶」或「原图铺满」。</span>
+              <span class="en">Built on AVAudioEngine with 10ms cosine fade-in/out boundaries for click-free Hook looping. On-device Vision foreground lifting lets you toggle between subject-cutout vinyl labels and full-bleed covers.</span>
+            </p>
+            <div class="feature-tags">
+              <span class="micro-tag">AVAudioEngine</span>
+              <span class="micro-tag">10ms Fade</span>
+              <span class="micro-tag">Apple Vision</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index">F-03 / ORGANIZE</span>
+            <h3>
+              <span class="zh">轻量归档与 Tap Tempo</span>
+              <span class="en">Flat Tagging &amp; Tap Tempo</span>
+            </h3>
+            <p>
+              <span class="zh">告别层层文件夹。用 #Tag、星级收藏、一句话备注与支持 ÷2 / ×2 的 Tap Tempo 快速标记 BPM。双端本地多字段秒搜标题、备注、标签与速度。</span>
+              <span class="en">Skip nested folders. Tag ideas with flat #Tags, star ratings, one-line notes, and a Tap Tempo tool with ÷2 / ×2 multipliers. Instant local search across title, note, tag, and BPM.</span>
+            </p>
+            <div class="feature-tags">
+              <span class="micro-tag">#Tags</span>
+              <span class="micro-tag">Tap Tempo ÷2 / ×2</span>
+              <span class="micro-tag">★ 1–5</span>
+            </div>
+          </article>
+
+          <article class="feature-card">
+            <span class="feature-index">F-04 / HANDOFF</span>
+            <h3>
+              <span class="zh">iCloud 同步与 Mac 一把拖进 DAW</span>
+              <span class="en">iCloud Sync &amp; Mac DAW Drag</span>
+            </h3>
+            <p>
+              <span class="zh">每条灵感独立存放于你的个人 iCloud Drive（Items/&lt;uuid&gt;/）以规避覆盖冲突。Mac 端直接拖动黑胶卡片即可将真实本地文件拖入 Logic Pro 等 DAW，支持完整音频 / Hook 切片与 WAV 导出（DAW 通用）。</span>
+              <span class="en">Every idea lives in its own iCloud Drive directory (Items/&lt;uuid&gt;/) to avoid sync conflicts. Drag vinyl cards straight into your DAW on Mac as full audio or Hook slices, with DAW-ready PCM WAV export.</span>
+            </p>
+            <div class="feature-tags">
+              <span class="micro-tag">iCloud Drive</span>
+              <span class="micro-tag">Hook Slice</span>
+              <span class="micro-tag">WAV (PCM)</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">02 — PRICING</span>
+            <h2>
+              <span class="zh">一次买断，拒绝订阅。</span>
+              <span class="en">Buy once. No subscriptions.</span>
+            </h2>
+          </div>
+          <p class="section-desc">
+            <span class="zh">免费版保留完整跨设备工作流；升级 Pro 一次解锁 iPhone + Mac 双端永久权益。</span>
+            <span class="en">The free tier keeps the full cross-device loop open. Pro is a single universal lifetime purchase for iPhone and Mac.</span>
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card">
+            <div class="price-top">
+              <span class="price-tier">Free</span>
+              <span class="status-chip">STARTER</span>
+            </div>
+            <div class="price-amount">
+              <span class="price-big"><span class="zh">¥0</span><span class="en">$0</span></span>
+            </div>
+            <p class="price-sub">
+              <span class="zh">完整体验手机抓灵感 → iCloud 同步 → Mac 拖进 DAW 的核心闭环。</span>
+              <span class="en">Full capture → iCloud sync → Mac DAW drag workflow to test with your setup.</span>
+            </p>
+            <ul class="check-list">
+              <li><span class="check-mark neutral">✓</span><span><span class="zh">最多保存 <strong>15 条</strong>灵感卡片</span><span class="en">Up to <strong>15 library items</strong></span></span></li>
+              <li><span class="check-mark neutral">✓</span><span><span class="zh">零爆音 Hook 循环、Vision 抠图与 Tap Tempo</span><span class="en">Zero-pop Hook loop, Vision cutout &amp; Tap Tempo</span></span></li>
+              <li><span class="check-mark neutral">✓</span><span><span class="zh">iCloud Drive 跨设备自动同步</span><span class="en">Automatic iCloud Drive sync</span></span></li>
+              <li><span class="check-mark neutral">✓</span><span><span class="zh">Mac 默认 .m4a 完整音频拖进 DAW</span><span class="en">Mac .m4a full-audio drag into your DAW</span></span></li>
+            </ul>
+            <a class="btn btn-outline" href="support.html">
+              <span class="zh">查看系统要求</span>
+              <span class="en">System requirements</span>
+            </a>
+          </div>
+
+          <div class="price-card featured">
+            <div class="price-top">
+              <span class="price-tier">Side B Pro</span>
+              <span class="pro-badge">LIFETIME</span>
+            </div>
+            <div class="price-amount">
+              <span class="price-big"><span class="zh">¥28</span><span class="en">$3.99</span></span>
+              <span class="price-note">
+                <span class="zh">一次性买断</span>
+                <span class="en">One-time purchase</span>
+              </span>
+            </div>
+            <p class="price-sub">
+              <span class="zh">iPhone + Mac 通用一次性买断，支持家人共享（Family Sharing）。</span>
+              <span class="en">Universal one-time purchase for iPhone &amp; Mac. Family Sharing supported.</span>
+            </p>
+            <ul class="check-list">
+              <li><span class="check-mark">✓</span><span><span class="zh"><strong>无限灵感条数</strong>容量</span><span class="en"><strong>Unlimited</strong> library items</span></span></li>
+              <li><span class="check-mark">✓</span><span><span class="zh"><strong>WAV 导出（DAW 通用）</strong>：输出未压缩 PCM 源文件，避免二次有损压缩，兼容主流 DAW 与采样器</span><span class="en"><strong>WAV Export (DAW-Ready PCM)</strong>: uncompressed PCM output to avoid re-compression and stay compatible with every DAW and sampler</span></span></li>
+              <li><span class="check-mark">✓</span><span><span class="zh"><strong>Hook 切片拖拽</strong>：仅将标记的副歌/乐句区间直接拖进轨道</span><span class="en"><strong>Hook slice drag</strong>: drop only your marked loop range straight onto a track</span></span></li>
+              <li><span class="check-mark">✓</span><span><span class="zh">包含免费版全部功能</span><span class="en">Everything in Free</span></span></li>
+            </ul>
+            <a class="btn btn-signal" href="mailto:1956518184a@gmail.com?subject=Side%20B%20Early%20Access">
+              <span class="zh">预约上线通知</span>
+              <span class="en">Notify me at launch</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="privacy-banner">
+          <div>
+            <h3>
+              <span class="zh">你的灵感，只属于你的设备与 iCloud。</span>
+              <span class="en">Your audio stays on your devices and iCloud.</span>
+            </h3>
+            <p>
+              <span class="zh">Side B 不设独立服务器，不收集任何个人身份信息或音频内容，不接入任何广告或分析 SDK。所有声音、封面与标签均在设备端处理，并通过你自己的 iCloud Drive 同步。</span>
+              <span class="en">Side B has no backend servers, no analytics or ad SDKs, and never collects your audio or personal data. Everything is processed on-device and synced privately via your own iCloud Drive.</span>
+            </p>
+          </div>
+          <a class="btn btn-outline" href="privacy.html">
+            <span class="zh">阅读隐私政策</span>
+            <span class="en">Read Privacy Policy</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono">© 2026 Side B · iOS 26 &amp; macOS 26</div>
+      <div class="footer-links">
+        <a href="privacy.html"><span class="zh">隐私政策</span><span class="en">Privacy</span></a>
+        <a href="terms.html"><span class="zh">使用条款</span><span class="en">Terms</span></a>
+        <a href="support.html"><span class="zh">技术支持</span><span class="en">Support</span></a>
+        <a href="mailto:1956518184a@gmail.com" class="mono">1956518184a@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
